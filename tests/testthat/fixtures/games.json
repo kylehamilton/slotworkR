@@ -1,0 +1,116 @@
+[
+  {
+    "id": 95,
+    "home_team_id": 4,
+    "away_team_id": 2,
+    "season_id": 8,
+    "pwhl_season_id": 8,
+    "venue_id": 19,
+    "date": "2026-04-01T23:00:00+00:00",
+    "venue": "Prudential Center | Newark",
+    "pwhl_game_id": 304,
+    "status": "Final OT",
+    "home_score": 4,
+    "away_score": 3,
+    "youtube_url": "https://www.youtube.com/watch?v=OpRQIhAfM2Q",
+    "video_type": "full",
+    "broadcasters": [
+      {
+        "name": "FanDuel",
+        "kind": "webcast",
+        "lang": "en"
+      },
+      {
+        "name": "MSG",
+        "kind": "video",
+        "lang": "fr"
+      },
+      {
+        "name": "TSN+",
+        "kind": "video",
+        "lang": "en"
+      }
+    ],
+    "has_video": true,
+    "home_xg": 2.0,
+    "away_xg": 1.89,
+    "home_xg_goals": 4,
+    "away_xg_goals": 3,
+    "home_win_pct": 56.8,
+    "away_win_pct": 43.2,
+    "overtime_pct": 26.8,
+    "prediction_basis": "this_season",
+    "prediction_basis_note": "Based on this season's games."
+  },
+  {
+    "id": 94,
+    "home_team_id": 3,
+    "away_team_id": 8,
+    "season_id": 8,
+    "pwhl_season_id": 8,
+    "venue_id": 2,
+    "date": "2026-04-01T23:00:00+00:00",
+    "venue": "Place Bell | Laval",
+    "pwhl_game_id": 305,
+    "status": "Final",
+    "home_score": 3,
+    "away_score": 0,
+    "youtube_url": "https://www.youtube.com/watch?v=qbRyz3VOi7U",
+    "video_type": "full",
+    "broadcasters": [
+      {
+        "name": "RDS",
+        "kind": "video",
+        "lang": "fr"
+      },
+      {
+        "name": "TSN",
+        "kind": "video",
+        "lang": "en"
+      }
+    ],
+    "has_video": true,
+    "home_xg": 1.89,
+    "away_xg": 1.14,
+    "home_xg_goals": 1,
+    "away_xg_goals": 0,
+    "home_win_pct": 61.4,
+    "away_win_pct": 38.6,
+    "overtime_pct": 26.9,
+    "prediction_basis": "this_season",
+    "prediction_basis_note": "Based on this season's games."
+  },
+  {
+    "id": 363,
+    "home_team_id": 1,
+    "away_team_id": 5,
+    "season_id": 13,
+    "pwhl_season_id": 11,
+    "venue_id": 31,
+    "date": "2027-01-02T17:00:00+00:00",
+    "venue": "Capital One Arena | Washington",
+    "pwhl_game_id": 404,
+    "status": "12:00 pm EST",
+    "home_score": null,
+    "away_score": null,
+    "youtube_url": null,
+    "video_type": null,
+    "broadcasters": [
+      {
+        "name": "SportsNet",
+        "kind": "video",
+        "lang": "en"
+      }
+    ],
+    "has_video": false,
+    "home_xg": null,
+    "away_xg": null,
+    "home_xg_goals": null,
+    "away_xg_goals": null,
+    "home_win_pct": 62.8,
+    "away_win_pct": 37.2,
+    "overtime_pct": 27.2,
+    "prediction_basis": "early_season",
+    "prediction_basis_note": "Early season, little data yet, so both teams are rated close to league average until each has played 10 games."
+  }
+]

@@ -1,0 +1,411 @@
+{
+  "recap_version": 1,
+  "game_id": 154,
+  "pwhl_game_id": 35,
+  "status": "final",
+  "final_label": "Final SO",
+  "date": "2024-02-22T00:00:00Z",
+  "start_time_tbd": false,
+  "venue": "UBS Arena | Elmont",
+  "season": {
+    "id": 9,
+    "label": "2023-24",
+    "playoff": false
+  },
+  "live": null,
+  "home": {
+    "id": 4,
+    "abbreviation": "NY",
+    "name": "New York Sirens",
+    "logo_url": "https://slotwork.com/api/images/teams/4.png",
+    "color": "#14b8a6",
+    "score": 3,
+    "shots": 21,
+    "xg": 1.3935,
+    "xg_5v5": 0.6014,
+    "pp_goals": 1,
+    "pp_opportunities": 3,
+    "faceoff_pct": 49.0,
+    "hits": 11,
+    "blocks": 6,
+    "pim": 10
+  },
+  "away": {
+    "id": 3,
+    "abbreviation": "MTL",
+    "name": "Montréal Victoire",
+    "logo_url": "https://slotwork.com/api/images/teams/3.png",
+    "color": "#862633",
+    "score": 2,
+    "shots": 23,
+    "xg": 1.7985,
+    "xg_5v5": 0.5406,
+    "pp_goals": 1,
+    "pp_opportunities": 5,
+    "faceoff_pct": 51.0,
+    "hits": 6,
+    "blocks": 4,
+    "pim": 6
+  },
+  "periods": [
+    {
+      "period": 1,
+      "label": "1st",
+      "home_goals": 2,
+      "away_goals": 0,
+      "home_shots": 6,
+      "away_shots": 6,
+      "home_xg": 0.4227,
+      "away_xg": 0.3503
+    },
+    {
+      "period": 2,
+      "label": "2nd",
+      "home_goals": 0,
+      "away_goals": 1,
+      "home_shots": 2,
+      "away_shots": 7,
+      "home_xg": 0.2062,
+      "away_xg": 0.5292
+    },
+    {
+      "period": 3,
+      "label": "3rd",
+      "home_goals": 0,
+      "away_goals": 1,
+      "home_shots": 9,
+      "away_shots": 6,
+      "home_xg": 0.4048,
+      "away_xg": 0.4203
+    },
+    {
+      "period": 4,
+      "label": "OT",
+      "home_goals": 0,
+      "away_goals": 0,
+      "home_shots": 4,
+      "away_shots": 4,
+      "home_xg": 0.3598,
+      "away_xg": 0.4987
+    },
+    {
+      "period": 5,
+      "label": "SO",
+      "home_goals": 1,
+      "away_goals": 0,
+      "home_shots": 0,
+      "away_shots": 0,
+      "home_xg": 0.0,
+      "away_xg": 0.0
+    }
+  ],
+  "goals": [
+    {
+      "period": 1,
+      "label": "1st",
+      "elapsed": "02:43",
+      "period_seconds": 163,
+      "seconds_elapsed": 163,
+      "team_id": 4,
+      "scorer": {
+        "id": 147,
+        "name": "Alex Carpenter",
+        "number": 25,
+        "position": "C",
+        "headshot_url": "https://slotwork.com/api/images/players/34.jpg"
+      },
+      "assists": [
+        {
+          "id": 57,
+          "name": "Abby Roque",
+          "number": 11,
+          "position": "C",
+          "headshot_url": "https://slotwork.com/api/images/players/42.jpg"
+        },
+        {
+          "id": 87,
+          "name": "Jaime Bourbonnais",
+          "number": 14,
+          "position": "LD",
+          "headshot_url": "https://slotwork.com/api/images/players/87.jpg"
+        }
+      ],
+      "strength": "PP",
+      "power_play": true,
+      "short_handed": false,
+      "empty_net": false,
+      "home_score_after": 1,
+      "away_score_after": 0,
+      "xg": 0.0859,
+      "video_url": "https://www.youtube.com/watch?v=TShJByKrMg4&t=198s",
+      "shot_type": "Wrist",
+      "distance_ft": 27.3,
+      "rebound": false
+    },
+    {
+      "period": 1,
+      "label": "1st",
+      "elapsed": "18:47",
+      "period_seconds": 1127,
+      "seconds_elapsed": 1127,
+      "team_id": 4,
+      "scorer": {
+        "id": 147,
+        "name": "Alex Carpenter",
+        "number": 25,
+        "position": "C",
+        "headshot_url": "https://slotwork.com/api/images/players/34.jpg"
+      },
+      "assists": [
+        {
+          "id": 57,
+          "name": "Abby Roque",
+          "number": 11,
+          "position": "C",
+          "headshot_url": "https://slotwork.com/api/images/players/42.jpg"
+        }
+      ],
+      "strength": "SH",
+      "power_play": false,
+      "short_handed": true,
+      "empty_net": false,
+      "home_score_after": 2,
+      "away_score_after": 0,
+      "xg": 0.1434,
+      "video_url": "https://www.youtube.com/watch?v=TShJByKrMg4&t=1240s",
+      "shot_type": "Wrist",
+      "distance_ft": 18.4,
+      "rebound": false
+    },
+    {
+      "period": 2,
+      "label": "2nd",
+      "elapsed": "16:04",
+      "period_seconds": 964,
+      "seconds_elapsed": 2164,
+      "team_id": 3,
+      "scorer": {
+        "id": 55,
+        "name": "Laura Stacey",
+        "number": 7,
+        "position": "RW",
+        "headshot_url": "https://slotwork.com/api/images/players/32.jpg"
+      },
+      "assists": [
+        {
+          "id": 69,
+          "name": "Catherine Dubois",
+          "number": 28,
+          "position": "LW",
+          "headshot_url": "https://slotwork.com/api/images/players/157.jpg"
+        },
+        {
+          "id": 189,
+          "name": "Tereza Vanišová",
+          "number": 21,
+          "position": "RW",
+          "headshot_url": "https://slotwork.com/api/images/players/161.jpg"
+        }
+      ],
+      "strength": "PP",
+      "power_play": true,
+      "short_handed": false,
+      "empty_net": false,
+      "home_score_after": 2,
+      "away_score_after": 1,
+      "xg": 0.0372,
+      "video_url": "https://www.youtube.com/watch?v=TShJByKrMg4&t=2503s",
+      "shot_type": "Wrist",
+      "distance_ft": 38.8,
+      "rebound": false
+    },
+    {
+      "period": 3,
+      "label": "3rd",
+      "elapsed": "08:29",
+      "period_seconds": 509,
+      "seconds_elapsed": 2909,
+      "team_id": 3,
+      "scorer": {
+        "id": 64,
+        "name": "Maureen Murphy",
+        "number": 15,
+        "position": "RW",
+        "headshot_url": "https://slotwork.com/api/images/players/98.jpg"
+      },
+      "assists": [
+        {
+          "id": 189,
+          "name": "Tereza Vanišová",
+          "number": 21,
+          "position": "RW",
+          "headshot_url": "https://slotwork.com/api/images/players/161.jpg"
+        },
+        {
+          "id": 33,
+          "name": "Madison Bizal",
+          "number": 6,
+          "position": "LD",
+          "headshot_url": "https://slotwork.com/api/images/players/162.jpg"
+        }
+      ],
+      "strength": "EV",
+      "power_play": false,
+      "short_handed": false,
+      "empty_net": false,
+      "home_score_after": 2,
+      "away_score_after": 2,
+      "xg": 0.0873,
+      "video_url": "https://www.youtube.com/watch?v=TShJByKrMg4&t=3480s",
+      "shot_type": "Wrist",
+      "distance_ft": 27.1,
+      "rebound": false
+    }
+  ],
+  "penalties": [],
+  "goalies": [
+    {
+      "player": {
+        "id": 20,
+        "name": "Abbey Levy",
+        "number": 39,
+        "position": "G",
+        "headshot_url": "https://slotwork.com/api/images/players/41.jpg"
+      },
+      "team_id": 4,
+      "saves": 21,
+      "shots_against": 23,
+      "goals_against": 2,
+      "xga": 1.7985,
+      "gsax": -0.2015,
+      "toi_seconds": 3900
+    },
+    {
+      "player": {
+        "id": 72,
+        "name": "Ann-Renée Desbiens",
+        "number": 35,
+        "position": "G",
+        "headshot_url": "https://slotwork.com/api/images/players/28.jpg"
+      },
+      "team_id": 3,
+      "saves": 19,
+      "shots_against": 21,
+      "goals_against": 2,
+      "xga": 1.3935,
+      "gsax": -0.6065,
+      "toi_seconds": 3900
+    }
+  ],
+  "stars": [],
+  "skaters": [],
+  "shots": [
+    {
+      "x": 99.0,
+      "y": 207.0,
+      "team_id": 4,
+      "player_id": 147,
+      "xg": 0.0859,
+      "is_goal": true,
+      "strength": "PP",
+      "period": 1,
+      "seconds_elapsed": 163,
+      "shot_type": "Wrist",
+      "distance_ft": 27.3,
+      "slot": false,
+      "rebound": false,
+      "goalie_id": 72
+    },
+    {
+      "x": 88.0,
+      "y": 147.0,
+      "team_id": 4,
+      "player_id": 147,
+      "xg": 0.1434,
+      "is_goal": true,
+      "strength": "SH",
+      "period": 1,
+      "seconds_elapsed": 1127,
+      "shot_type": "Wrist",
+      "distance_ft": 18.4,
+      "slot": true,
+      "rebound": false,
+      "goalie_id": 72
+    },
+    {
+      "x": 483.0,
+      "y": 245.0,
+      "team_id": 3,
+      "player_id": 55,
+      "xg": 0.0372,
+      "is_goal": true,
+      "strength": "SH",
+      "period": 2,
+      "seconds_elapsed": 2164,
+      "shot_type": "Wrist",
+      "distance_ft": 38.8,
+      "slot": false,
+      "rebound": false,
+      "goalie_id": 20
+    },
+    {
+      "x": 494.0,
+      "y": 108.0,
+      "team_id": 3,
+      "player_id": 64,
+      "xg": 0.0873,
+      "is_goal": true,
+      "strength": "EV",
+      "period": 3,
+      "seconds_elapsed": 2909,
+      "shot_type": "Wrist",
+      "distance_ft": 27.1,
+      "slot": false,
+      "rebound": false,
+      "goalie_id": 20
+    }
+  ],
+  "win_chance": [],
+  "officials": [],
+  "season_series": {
+    "kind": "regular",
+    "meeting": 3,
+    "of": 5,
+    "home_wins": 1,
+    "away_wins": 2,
+    "label": "Meeting 3 of 5 · MTL leads 2-1"
+  },
+  "lines": [],
+  "goalie_changes": [],
+  "strength": null,
+  "penalty_box": [],
+  "on_ice": [],
+  "starting_goalies": [
+    {
+      "team_id": 4,
+      "player": {
+        "id": 20,
+        "name": "Abbey Levy",
+        "number": 39,
+        "position": "G",
+        "headshot_url": "https://slotwork.com/api/images/players/41.jpg"
+      }
+    },
+    {
+      "team_id": 3,
+      "player": {
+        "id": 72,
+        "name": "Ann-Renée Desbiens",
+        "number": 35,
+        "position": "G",
+        "headshot_url": "https://slotwork.com/api/images/players/28.jpg"
+      }
+    }
+  ],
+  "links": {
+    "game_url": "https://slotwork.com/games/154/",
+    "watch_url": "https://www.youtube.com/watch?v=TShJByKrMg4"
+  },
+  "generated_at": "2027-01-01T22:47:46Z",
+  "content_hash": "5ab1f888e3ebe132b7334858f78becbf474bf97f2691fa4dcac9f75428dd966e"
+}

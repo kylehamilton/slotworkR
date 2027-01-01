@@ -1,0 +1,110 @@
+{
+  "recap_version": 1,
+  "game_id": 363,
+  "pwhl_game_id": 404,
+  "status": "scheduled",
+  "final_label": null,
+  "date": "2027-01-02T17:00:00Z",
+  "start_time_tbd": false,
+  "venue": "Capital One Arena | Washington",
+  "season": {
+    "id": 13,
+    "label": "2026-27",
+    "playoff": false
+  },
+  "live": null,
+  "home": {
+    "id": 1,
+    "abbreviation": "BOS",
+    "name": "Boston Fleet",
+    "logo_url": "https://slotwork.com/api/images/teams/1.png",
+    "color": "#0f4c81",
+    "score": null,
+    "shots": 0,
+    "xg": 0.0,
+    "xg_5v5": 0.0,
+    "pp_goals": 0,
+    "pp_opportunities": 0,
+    "faceoff_pct": 0.0,
+    "hits": 0,
+    "blocks": 0,
+    "pim": 0
+  },
+  "away": {
+    "id": 5,
+    "abbreviation": "OTT",
+    "name": "Ottawa Charge",
+    "logo_url": "https://slotwork.com/api/images/teams/5.png",
+    "color": "#b91c1c",
+    "score": null,
+    "shots": 0,
+    "xg": 0.0,
+    "xg_5v5": 0.0,
+    "pp_goals": 0,
+    "pp_opportunities": 0,
+    "faceoff_pct": 0.0,
+    "hits": 0,
+    "blocks": 0,
+    "pim": 0
+  },
+  "periods": [
+    {
+      "period": 1,
+      "label": "1st",
+      "home_goals": 0,
+      "away_goals": 0,
+      "home_shots": 0,
+      "away_shots": 0,
+      "home_xg": 0.0,
+      "away_xg": 0.0
+    },
+    {
+      "period": 2,
+      "label": "2nd",
+      "home_goals": 0,
+      "away_goals": 0,
+      "home_shots": 0,
+      "away_shots": 0,
+      "home_xg": 0.0,
+      "away_xg": 0.0
+    },
+    {
+      "period": 3,
+      "label": "3rd",
+      "home_goals": 0,
+      "away_goals": 0,
+      "home_shots": 0,
+      "away_shots": 0,
+      "home_xg": 0.0,
+      "away_xg": 0.0
+    }
+  ],
+  "goals": [],
+  "penalties": [],
+  "goalies": [],
+  "stars": [],
+  "skaters": [],
+  "shots": [],
+  "win_chance": [],
+  "officials": [],
+  "season_series": {
+    "kind": "regular",
+    "meeting": 2,
+    "of": 3,
+    "home_wins": 1,
+    "away_wins": 0,
+    "label": "Meeting 2 of 3 · BOS leads 1-0"
+  },
+  "lines": [],
+  "goalie_changes": [],
+  "strength": null,
+  "penalty_box": [],
+  "on_ice": [],
+  "starting_goalies": [],
+  "links": {
+    "game_url": "https://slotwork.com/games/363/",
+    "watch_url": null
+  },
+  "generated_at": "2027-01-01T22:31:49Z",
+  "content_hash": "e0ad2e0851da47bcdffdee98270caab81d41b89bc586421b738497cc346a4902"
+}

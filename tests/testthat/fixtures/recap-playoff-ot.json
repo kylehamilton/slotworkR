@@ -1,0 +1,938 @@
+{
+  "recap_version": 1,
+  "game_id": 299,
+  "pwhl_game_id": 199,
+  "status": "final",
+  "final_label": "Final 4OT",
+  "date": "2025-05-11T18:00:00Z",
+  "start_time_tbd": false,
+  "venue": "Place Bell | Laval",
+  "season": {
+    "id": 11,
+    "label": "2024-25 Playoffs",
+    "playoff": true
+  },
+  "live": null,
+  "home": {
+    "id": 3,
+    "abbreviation": "MTL",
+    "name": "Montréal Victoire",
+    "logo_url": "https://slotwork.com/api/images/teams/3.png",
+    "color": "#862633",
+    "score": 3,
+    "shots": 56,
+    "xg": 3.51,
+    "xg_5v5": 2.9326,
+    "pp_goals": 0,
+    "pp_opportunities": 4,
+    "faceoff_pct": 50.9,
+    "hits": 15,
+    "blocks": 51,
+    "pim": 4
+  },
+  "away": {
+    "id": 5,
+    "abbreviation": "OTT",
+    "name": "Ottawa Charge",
+    "logo_url": "https://slotwork.com/api/images/teams/5.png",
+    "color": "#b91c1c",
+    "score": 2,
+    "shots": 65,
+    "xg": 3.7798,
+    "xg_5v5": 3.3451,
+    "pp_goals": 0,
+    "pp_opportunities": 2,
+    "faceoff_pct": 49.1,
+    "hits": 13,
+    "blocks": 33,
+    "pim": 8
+  },
+  "periods": [
+    {
+      "period": 1,
+      "label": "1st",
+      "home_goals": 1,
+      "away_goals": 0,
+      "home_shots": 8,
+      "away_shots": 8,
+      "home_xg": 0.3688,
+      "away_xg": 0.3496
+    },
+    {
+      "period": 2,
+      "label": "2nd",
+      "home_goals": 1,
+      "away_goals": 0,
+      "home_shots": 9,
+      "away_shots": 11,
+      "home_xg": 0.5067,
+      "away_xg": 0.6945
+    },
+    {
+      "period": 3,
+      "label": "3rd",
+      "home_goals": 0,
+      "away_goals": 2,
+      "home_shots": 6,
+      "away_shots": 14,
+      "home_xg": 0.271,
+      "away_xg": 0.9675
+    },
+    {
+      "period": 4,
+      "label": "OT",
+      "home_goals": 0,
+      "away_goals": 0,
+      "home_shots": 7,
+      "away_shots": 11,
+      "home_xg": 0.4897,
+      "away_xg": 0.5496
+    },
+    {
+      "period": 5,
+      "label": "2OT",
+      "home_goals": 0,
+      "away_goals": 0,
+      "home_shots": 8,
+      "away_shots": 8,
+      "home_xg": 0.7512,
+      "away_xg": 0.4283
+    },
+    {
+      "period": 6,
+      "label": "3OT",
+      "home_goals": 0,
+      "away_goals": 0,
+      "home_shots": 8,
+      "away_shots": 5,
+      "home_xg": 0.4925,
+      "away_xg": 0.3246
+    },
+    {
+      "period": 7,
+      "label": "4OT",
+      "home_goals": 1,
+      "away_goals": 0,
+      "home_shots": 10,
+      "away_shots": 8,
+      "home_xg": 0.6301,
+      "away_xg": 0.4657
+    }
+  ],
+  "goals": [
+    {
+      "period": 1,
+      "label": "1st",
+      "elapsed": "02:25",
+      "period_seconds": 145,
+      "seconds_elapsed": 145,
+      "team_id": 3,
+      "scorer": {
+        "id": 100,
+        "name": "Kristin O'Neill",
+        "number": 43,
+        "position": "C",
+        "headshot_url": "https://slotwork.com/api/images/players/30.jpg"
+      },
+      "assists": [
+        {
+          "id": 63,
+          "name": "Kaitlin Willoughby",
+          "number": 19,
+          "position": "RW",
+          "headshot_url": "https://slotwork.com/api/images/players/128.jpg"
+        },
+        {
+          "id": 134,
+          "name": "Anna Wilgren",
+          "number": 5,
+          "position": "LD",
+          "headshot_url": "https://slotwork.com/api/images/players/203.jpg"
+        }
+      ],
+      "strength": "EV",
+      "power_play": false,
+      "short_handed": false,
+      "empty_net": false,
+      "home_score_after": 1,
+      "away_score_after": 0,
+      "xg": 0.0953,
+      "video_url": "https://www.youtube.com/watch?v=V9prwuPaaX4&t=208s",
+      "shot_type": "Backhand",
+      "distance_ft": 11.0,
+      "rebound": false
+    },
+    {
+      "period": 2,
+      "label": "2nd",
+      "elapsed": "08:35",
+      "period_seconds": 515,
+      "seconds_elapsed": 1715,
+      "team_id": 3,
+      "scorer": {
+        "id": 55,
+        "name": "Laura Stacey",
+        "number": 7,
+        "position": "RW",
+        "headshot_url": "https://slotwork.com/api/images/players/32.jpg"
+      },
+      "assists": [
+        {
+          "id": 134,
+          "name": "Anna Wilgren",
+          "number": 5,
+          "position": "LD",
+          "headshot_url": "https://slotwork.com/api/images/players/203.jpg"
+        },
+        {
+          "id": 188,
+          "name": "Jenn Gardiner",
+          "number": 12,
+          "position": "LW",
+          "headshot_url": "https://slotwork.com/api/images/players/198.jpg"
+        }
+      ],
+      "strength": "EV",
+      "power_play": false,
+      "short_handed": false,
+      "empty_net": false,
+      "home_score_after": 2,
+      "away_score_after": 0,
+      "xg": 0.0338,
+      "video_url": "https://www.youtube.com/watch?v=V9prwuPaaX4&t=1099s",
+      "shot_type": "Wrist",
+      "distance_ft": 37.2,
+      "rebound": false
+    },
+    {
+      "period": 3,
+      "label": "3rd",
+      "elapsed": "15:26",
+      "period_seconds": 926,
+      "seconds_elapsed": 3326,
+      "team_id": 5,
+      "scorer": {
+        "id": 132,
+        "name": "Aneta Tejralová",
+        "number": 2,
+        "position": "LD",
+        "headshot_url": "https://slotwork.com/api/images/players/62.jpg"
+      },
+      "assists": [
+        {
+          "id": 117,
+          "name": "Brianne Jenner",
+          "number": 19,
+          "position": "C",
+          "headshot_url": "https://slotwork.com/api/images/players/58.jpg"
+        }
+      ],
+      "strength": "EV",
+      "power_play": false,
+      "short_handed": false,
+      "empty_net": false,
+      "home_score_after": 2,
+      "away_score_after": 1,
+      "xg": 0.0174,
+      "video_url": "https://www.youtube.com/watch?v=V9prwuPaaX4&t=2632s",
+      "shot_type": "Wrist",
+      "distance_ft": 56.2,
+      "rebound": false
+    },
+    {
+      "period": 3,
+      "label": "3rd",
+      "elapsed": "19:18",
+      "period_seconds": 1158,
+      "seconds_elapsed": 3558,
+      "team_id": 5,
+      "scorer": {
+        "id": 117,
+        "name": "Brianne Jenner",
+        "number": 19,
+        "position": "C",
+        "headshot_url": "https://slotwork.com/api/images/players/58.jpg"
+      },
+      "assists": [
+        {
+          "id": 121,
+          "name": "Emily Clark",
+          "number": 26,
+          "position": "LW",
+          "headshot_url": "https://slotwork.com/api/images/players/53.jpg"
+        },
+        {
+          "id": 189,
+          "name": "Tereza Vanišová",
+          "number": 13,
+          "position": "RW",
+          "headshot_url": "https://slotwork.com/api/images/players/161.jpg"
+        }
+      ],
+      "strength": "EV",
+      "power_play": false,
+      "short_handed": false,
+      "empty_net": false,
+      "home_score_after": 2,
+      "away_score_after": 2,
+      "xg": 0.0927,
+      "video_url": "https://www.youtube.com/watch?v=V9prwuPaaX4&t=2834s",
+      "shot_type": "Snap",
+      "distance_ft": 23.2,
+      "rebound": false
+    },
+    {
+      "period": 7,
+      "label": "4OT",
+      "elapsed": "15:33",
+      "period_seconds": 933,
+      "seconds_elapsed": 8133,
+      "team_id": 3,
+      "scorer": {
+        "id": 69,
+        "name": "Catherine Dubois",
+        "number": 28,
+        "position": "LW",
+        "headshot_url": "https://slotwork.com/api/images/players/157.jpg"
+      },
+      "assists": [
+        {
+          "id": 100,
+          "name": "Kristin O'Neill",
+          "number": 43,
+          "position": "C",
+          "headshot_url": "https://slotwork.com/api/images/players/30.jpg"
+        }
+      ],
+      "strength": "EV",
+      "power_play": false,
+      "short_handed": false,
+      "empty_net": false,
+      "home_score_after": 3,
+      "away_score_after": 2,
+      "xg": 0.1046,
+      "video_url": null,
+      "shot_type": "Wrist",
+      "distance_ft": 17.7,
+      "rebound": false
+    }
+  ],
+  "penalties": [
+    {
+      "period": 1,
+      "label": "1st",
+      "elapsed": "05:36",
+      "period_seconds": 336,
+      "seconds_elapsed": 336,
+      "team_id": 5,
+      "player": {
+        "id": 157,
+        "name": "Danielle Serdachny",
+        "number": 92,
+        "position": "RW",
+        "headshot_url": "https://slotwork.com/api/images/players/224.jpg"
+      },
+      "infraction": "Interference",
+      "minutes": 2,
+      "drawn_by": {
+        "id": 69,
+        "name": "Catherine Dubois",
+        "number": 28,
+        "position": "LW",
+        "headshot_url": "https://slotwork.com/api/images/players/157.jpg"
+      },
+      "drawn_source": "model",
+      "served_from": 336,
+      "served_to": 456
+    },
+    {
+      "period": 2,
+      "label": "2nd",
+      "elapsed": "09:19",
+      "period_seconds": 559,
+      "seconds_elapsed": 1759,
+      "team_id": 5,
+      "player": null,
+      "infraction": "Delay of Game - Coaches Challenge",
+      "minutes": 2,
+      "drawn_by": null,
+      "drawn_source": null,
+      "served_from": 1759,
+      "served_to": 1879
+    },
+    {
+      "period": 4,
+      "label": "OT",
+      "elapsed": "05:43",
+      "period_seconds": 343,
+      "seconds_elapsed": 3943,
+      "team_id": 3,
+      "player": null,
+      "infraction": "Too Many Players",
+      "minutes": 2,
+      "drawn_by": null,
+      "drawn_source": null,
+      "served_from": 3943,
+      "served_to": 4063
+    },
+    {
+      "period": 4,
+      "label": "OT",
+      "elapsed": "07:19",
+      "period_seconds": 439,
+      "seconds_elapsed": 4039,
+      "team_id": 3,
+      "player": {
+        "id": 64,
+        "name": "Maureen Murphy",
+        "number": 21,
+        "position": "RW",
+        "headshot_url": "https://slotwork.com/api/images/players/98.jpg"
+      },
+      "infraction": "Slashing",
+      "minutes": 2,
+      "drawn_by": null,
+      "drawn_source": null,
+      "served_from": 4039,
+      "served_to": 4159
+    },
+    {
+      "period": 4,
+      "label": "OT",
+      "elapsed": "14:00",
+      "period_seconds": 840,
+      "seconds_elapsed": 4440,
+      "team_id": 5,
+      "player": {
+        "id": 130,
+        "name": "Ronja Savolainen",
+        "number": 88,
+        "position": "LD",
+        "headshot_url": "https://slotwork.com/api/images/players/223.jpg"
+      },
+      "infraction": "Delay of Game",
+      "minutes": 2,
+      "drawn_by": null,
+      "drawn_source": null,
+      "served_from": 4440,
+      "served_to": 4560
+    },
+    {
+      "period": 4,
+      "label": "OT",
+      "elapsed": "14:26",
+      "period_seconds": 866,
+      "seconds_elapsed": 4466,
+      "team_id": 5,
+      "player": {
+        "id": 1,
+        "name": "Zoe Boyd",
+        "number": 3,
+        "position": "LD",
+        "headshot_url": "https://slotwork.com/api/images/players/52.jpg"
+      },
+      "infraction": "Tripping",
+      "minutes": 2,
+      "drawn_by": {
+        "id": 55,
+        "name": "Laura Stacey",
+        "number": 7,
+        "position": "RW",
+        "headshot_url": "https://slotwork.com/api/images/players/32.jpg"
+      },
+      "drawn_source": "model",
+      "served_from": 4466,
+      "served_to": 4586
+    }
+  ],
+  "goalies": [
+    {
+      "player": {
+        "id": 72,
+        "name": "Ann-Renée Desbiens",
+        "number": 35,
+        "position": "G",
+        "headshot_url": "https://slotwork.com/api/images/players/28.jpg"
+      },
+      "team_id": 3,
+      "saves": 63,
+      "shots_against": 65,
+      "goals_against": 2,
+      "xga": 3.7798,
+      "gsax": 1.7798,
+      "toi_seconds": 8130
+    },
+    {
+      "player": {
+        "id": 124,
+        "name": "Gwyneth Philips",
+        "number": 33,
+        "position": "G",
+        "headshot_url": "https://slotwork.com/api/images/players/222.jpg"
+      },
+      "team_id": 5,
+      "saves": 53,
+      "shots_against": 56,
+      "goals_against": 3,
+      "xga": 3.51,
+      "gsax": 0.51,
+      "toi_seconds": 8073
+    }
+  ],
+  "stars": [
+    {
+      "rank": 1,
+      "player": {
+        "id": 72,
+        "name": "Ann-Renée Desbiens",
+        "number": 35,
+        "position": "G",
+        "headshot_url": "https://slotwork.com/api/images/players/28.jpg"
+      },
+      "team_id": 3,
+      "line": "63 of 65 saves"
+    },
+    {
+      "rank": 2,
+      "player": {
+        "id": 55,
+        "name": "Laura Stacey",
+        "number": 7,
+        "position": "RW",
+        "headshot_url": "https://slotwork.com/api/images/players/32.jpg"
+      },
+      "team_id": 3,
+      "line": "1G 12 SOG 3 BLK"
+    },
+    {
+      "rank": 3,
+      "player": {
+        "id": 69,
+        "name": "Catherine Dubois",
+        "number": 28,
+        "position": "LW",
+        "headshot_url": "https://slotwork.com/api/images/players/157.jpg"
+      },
+      "team_id": 3,
+      "line": "1G 7 SOG 1 BLK"
+    }
+  ],
+  "skaters": [
+    {
+      "player": {
+        "id": 100,
+        "name": "Kristin O'Neill",
+        "number": 43,
+        "position": "C",
+        "headshot_url": "https://slotwork.com/api/images/players/30.jpg"
+      },
+      "team_id": 3,
+      "position": "C",
+      "number": 43,
+      "g": 1,
+      "a": 1,
+      "p": 2,
+      "sog": 4,
+      "pm": 2,
+      "pim": 0,
+      "hits": 0,
+      "blocks": 2,
+      "fo_wins": 20,
+      "fo_attempts": 37,
+      "toi_seconds": 2300
+    },
+    {
+      "player": {
+        "id": 134,
+        "name": "Anna Wilgren",
+        "number": 5,
+        "position": "LD",
+        "headshot_url": "https://slotwork.com/api/images/players/203.jpg"
+      },
+      "team_id": 3,
+      "position": "LD",
+      "number": 5,
+      "g": 0,
+      "a": 2,
+      "p": 2,
+      "sog": 2,
+      "pm": 0,
+      "pim": 0,
+      "hits": 1,
+      "blocks": 4,
+      "fo_wins": 0,
+      "fo_attempts": 0,
+      "toi_seconds": 3064
+    },
+    {
+      "player": {
+        "id": 55,
+        "name": "Laura Stacey",
+        "number": 7,
+        "position": "RW",
+        "headshot_url": "https://slotwork.com/api/images/players/32.jpg"
+      },
+      "team_id": 3,
+      "position": "RW",
+      "number": 7,
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "sog": 12,
+      "pm": -1,
+      "pim": 0,
+      "hits": 2,
+      "blocks": 3,
+      "fo_wins": 1,
+      "fo_attempts": 1,
+      "toi_seconds": 2807
+    },
+    {
+      "player": {
+        "id": 69,
+        "name": "Catherine Dubois",
+        "number": 28,
+        "position": "LW",
+        "headshot_url": "https://slotwork.com/api/images/players/157.jpg"
+      },
+      "team_id": 3,
+      "position": "LW",
+      "number": 28,
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "sog": 7,
+      "pm": 2,
+      "pim": 0,
+      "hits": 1,
+      "blocks": 1,
+      "fo_wins": 0,
+      "fo_attempts": 1,
+      "toi_seconds": 2123
+    }
+  ],
+  "shots": [
+    {
+      "x": 419.0,
+      "y": 248.0,
+      "team_id": 5,
+      "player_id": 125,
+      "xg": 0.0186,
+      "is_goal": false,
+      "strength": "EV",
+      "period": 1,
+      "seconds_elapsed": 134,
+      "shot_type": "Slap",
+      "distance_ft": 56.6,
+      "slot": false,
+      "rebound": false,
+      "goalie_id": 72
+    },
+    {
+      "x": 66.0,
+      "y": 149.0,
+      "team_id": 3,
+      "player_id": 100,
+      "xg": 0.0953,
+      "is_goal": true,
+      "strength": "EV",
+      "period": 1,
+      "seconds_elapsed": 145,
+      "shot_type": "Backhand",
+      "distance_ft": 11.0,
+      "slot": true,
+      "rebound": false,
+      "goalie_id": 124
+    },
+    {
+      "x": 53.0,
+      "y": 226.0,
+      "team_id": 3,
+      "player_id": 64,
+      "xg": 0.0246,
+      "is_goal": false,
+      "strength": "EV",
+      "period": 1,
+      "seconds_elapsed": 217,
+      "shot_type": "Backhand",
+      "distance_ft": 22.5,
+      "slot": false,
+      "rebound": false,
+      "goalie_id": 124
+    },
+    {
+      "x": 468.0,
+      "y": 162.0,
+      "team_id": 5,
+      "player_id": 1,
+      "xg": 0.0673,
+      "is_goal": false,
+      "strength": "EV",
+      "period": 1,
+      "seconds_elapsed": 238,
+      "shot_type": "Wrist",
+      "distance_ft": 33.2,
+      "slot": false,
+      "rebound": false,
+      "goalie_id": 72
+    },
+    {
+      "x": 461.0,
+      "y": 83.0,
+      "team_id": 5,
+      "player_id": 157,
+      "xg": 0.0434,
+      "is_goal": false,
+      "strength": "EV",
+      "period": 1,
+      "seconds_elapsed": 327,
+      "shot_type": "Default",
+      "distance_ft": 40.1,
+      "slot": false,
+      "rebound": false,
+      "goalie_id": 72
+    }
+  ],
+  "win_chance": [
+    {
+      "seconds_elapsed": 0,
+      "home": 0.5688
+    },
+    {
+      "seconds_elapsed": 102,
+      "home": 0.5678
+    },
+    {
+      "seconds_elapsed": 131,
+      "home": 0.5676
+    },
+    {
+      "seconds_elapsed": 145,
+      "home": 0.7347
+    }
+  ],
+  "officials": [],
+  "season_series": {
+    "kind": "playoff",
+    "meeting": 2,
+    "of": 5,
+    "home_wins": 1,
+    "away_wins": 1,
+    "label": "Series tied 1-1"
+  },
+  "lines": [
+    {
+      "team_id": 3,
+      "kind": "F",
+      "players": [
+        {
+          "id": 188,
+          "name": "Jenn Gardiner",
+          "number": 12,
+          "position": "LW",
+          "headshot_url": "https://slotwork.com/api/images/players/198.jpg"
+        },
+        {
+          "id": 70,
+          "name": "Marie-Philip Poulin",
+          "number": 29,
+          "position": "C",
+          "headshot_url": "https://slotwork.com/api/images/players/31.jpg"
+        },
+        {
+          "id": 55,
+          "name": "Laura Stacey",
+          "number": 7,
+          "position": "RW",
+          "headshot_url": "https://slotwork.com/api/images/players/32.jpg"
+        }
+      ],
+      "toi_seconds": 1856
+    },
+    {
+      "team_id": 3,
+      "kind": "F",
+      "players": [
+        {
+          "id": 69,
+          "name": "Catherine Dubois",
+          "number": 28,
+          "position": "LW",
+          "headshot_url": "https://slotwork.com/api/images/players/157.jpg"
+        },
+        {
+          "id": 100,
+          "name": "Kristin O'Neill",
+          "number": 43,
+          "position": "C",
+          "headshot_url": "https://slotwork.com/api/images/players/30.jpg"
+        },
+        {
+          "id": 63,
+          "name": "Kaitlin Willoughby",
+          "number": 19,
+          "position": "RW",
+          "headshot_url": "https://slotwork.com/api/images/players/128.jpg"
+        }
+      ],
+      "toi_seconds": 1474
+    },
+    {
+      "team_id": 3,
+      "kind": "F",
+      "players": [
+        {
+          "id": 67,
+          "name": "Lina Ljungblom",
+          "number": 25,
+          "position": "LW",
+          "headshot_url": "https://slotwork.com/api/images/players/201.jpg"
+        },
+        {
+          "id": 64,
+          "name": "Maureen Murphy",
+          "number": 21,
+          "position": "RW",
+          "headshot_url": "https://slotwork.com/api/images/players/98.jpg"
+        },
+        {
+          "id": 197,
+          "name": "Abby Boreen",
+          "number": 24,
+          "position": "RW",
+          "headshot_url": "https://slotwork.com/api/images/players/114.jpg"
+        }
+      ],
+      "toi_seconds": 910
+    }
+  ],
+  "goalie_changes": [
+    {
+      "period": 1,
+      "label": "1st",
+      "elapsed": "00:00",
+      "period_seconds": 0,
+      "seconds_elapsed": 0,
+      "team_id": 5,
+      "goalie_in": {
+        "id": 124,
+        "name": "Gwyneth Philips",
+        "number": 33,
+        "position": "G",
+        "headshot_url": "https://slotwork.com/api/images/players/222.jpg"
+      },
+      "goalie_out": null
+    },
+    {
+      "period": 1,
+      "label": "1st",
+      "elapsed": "00:00",
+      "period_seconds": 0,
+      "seconds_elapsed": 0,
+      "team_id": 3,
+      "goalie_in": {
+        "id": 72,
+        "name": "Ann-Renée Desbiens",
+        "number": 35,
+        "position": "G",
+        "headshot_url": "https://slotwork.com/api/images/players/28.jpg"
+      },
+      "goalie_out": null
+    },
+    {
+      "period": 3,
+      "label": "3rd",
+      "elapsed": "18:18",
+      "period_seconds": 1098,
+      "seconds_elapsed": 3498,
+      "team_id": 5,
+      "goalie_in": null,
+      "goalie_out": {
+        "id": 124,
+        "name": "Gwyneth Philips",
+        "number": 33,
+        "position": "G",
+        "headshot_url": "https://slotwork.com/api/images/players/222.jpg"
+      }
+    },
+    {
+      "period": 3,
+      "label": "3rd",
+      "elapsed": "19:18",
+      "period_seconds": 1158,
+      "seconds_elapsed": 3558,
+      "team_id": 5,
+      "goalie_in": {
+        "id": 124,
+        "name": "Gwyneth Philips",
+        "number": 33,
+        "position": "G",
+        "headshot_url": "https://slotwork.com/api/images/players/222.jpg"
+      },
+      "goalie_out": null
+    },
+    {
+      "period": 4,
+      "label": "OT",
+      "elapsed": "14:23",
+      "period_seconds": 863,
+      "seconds_elapsed": 4463,
+      "team_id": 3,
+      "goalie_in": null,
+      "goalie_out": {
+        "id": 72,
+        "name": "Ann-Renée Desbiens",
+        "number": 35,
+        "position": "G",
+        "headshot_url": "https://slotwork.com/api/images/players/28.jpg"
+      }
+    },
+    {
+      "period": 4,
+      "label": "OT",
+      "elapsed": "14:26",
+      "period_seconds": 866,
+      "seconds_elapsed": 4466,
+      "team_id": 3,
+      "goalie_in": {
+        "id": 72,
+        "name": "Ann-Renée Desbiens",
+        "number": 35,
+        "position": "G",
+        "headshot_url": "https://slotwork.com/api/images/players/28.jpg"
+      },
+      "goalie_out": null
+    }
+  ],
+  "strength": null,
+  "penalty_box": [],
+  "on_ice": [],
+  "starting_goalies": [
+    {
+      "team_id": 3,
+      "player": {
+        "id": 72,
+        "name": "Ann-Renée Desbiens",
+        "number": 35,
+        "position": "G",
+        "headshot_url": "https://slotwork.com/api/images/players/28.jpg"
+      }
+    },
+    {
+      "team_id": 5,
+      "player": {
+        "id": 124,
+        "name": "Gwyneth Philips",
+        "number": 33,
+        "position": "G",
+        "headshot_url": "https://slotwork.com/api/images/players/222.jpg"
+      }
+    }
+  ],
+  "links": {
+    "game_url": "https://slotwork.com/games/299/",
+    "watch_url": "https://www.youtube.com/watch?v=V9prwuPaaX4"
+  },
+  "generated_at": "2027-01-01T22:31:54Z",
+  "content_hash": "4769643a43c6cdc3a291fba9ae89712aa6aaf94bdcaa9ccf48c429d7c5adcd5f"
+}
